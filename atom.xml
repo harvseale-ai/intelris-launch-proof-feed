@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://harvseale-ai.github.io/intelris-launch-proof-feed/</id>
+  <title>Intelris launch proof feed</title>
+  <updated>2026-12-12T18:00:00Z</updated>
+  <author><name>Intelris</name></author>
+  <link rel="self" href="https://harvseale-ai.github.io/intelris-launch-proof-feed/atom.xml"/>
+  <entry>
+    <id>https://harvseale-ai.github.io/intelris-launch-proof-feed/#launch-proof-1</id>
+    <title>Personal Independence Payment</title>
+    <updated>2026-12-12T18:00:00Z</updated>
+    <link href="https://harvseale-ai.github.io/intelris-launch-proof-feed/#launch-proof-1"/>
+    <summary>Personal Independence Payment.</summary>
+  </entry>
+</feed>
