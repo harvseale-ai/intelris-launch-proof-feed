@@ -2,8 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:3f1c0e52-7b4d-4e08-9c35-0d6f2b81e7c4</id>
   <title>Intelris launch proof feed</title>
-  <updated>2026-12-12T19:30:00Z</updated>
+  <updated>2026-12-12T21:30:00Z</updated>
   <author><name>Intelris</name></author>
+  <entry>
+    <id>urn:uuid:8e4f2d17-6b3c-4a90-b5e1-7c2d9f0a4b38</id>
+    <title>Personal Independence Payment</title>
+    <updated>2026-12-12T21:30:00Z</updated>
+    <summary>Personal Independence Payment.</summary>
+  </entry>
   <entry>
     <id>urn:uuid:5b0d3e71-2c8f-4f16-8e04-1d7c3b92f6e5</id>
     <title>Personal Independence Payment</title>
